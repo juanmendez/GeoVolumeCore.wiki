@@ -62,3 +62,7 @@ We write the initial modeling for fences. This modeling is used later in Android
 
 **Fencing VM**
 What we have done previously requires now to work through our ViewModel. Our application should provide a default VolumeFence embedded in the Presenter's own module which is mentioned in `MVP Pattern`. Our ViewModel must make use of that fence, and we can write tests to update the ViewModel, and see changes happening in the VolumeFence. Once this is done, then we can start testing the app and see the initial results in VolumeFence be displayed, and changed by us.
+
+Once VolumeFence is valid and ready there should be a button to run it, or another one to just cancel our changes. So when the fence is run, then it's saved. When the fence changes are canceled, then the fence changes are not stored.
+
+Storing VolumeFence helps if the phone is rebooted, and the fence should be active again
