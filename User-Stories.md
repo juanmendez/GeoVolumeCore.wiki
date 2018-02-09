@@ -11,3 +11,5 @@
 * User can enable headphones to be excluded while device is muted
 * User cannot click to enable fence if there is anything missing such as perimeter or an interval etc
   * Any other fence operating is going to be turned off, and current fence takes its place
+* User sees a button to start the fence once it's valid
+* User sees a button to ignore the fence
