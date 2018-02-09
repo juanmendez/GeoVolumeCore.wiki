@@ -3,5 +3,10 @@
 * User can press a button and start tracking his/her current location
 
 **Fence interface**
-* User needs to measure how long to have the phone's volume turn off. 
-* User needs to make a perimeter in her current location
+* User needs to click enable `TimeFence`
+ * User needs to measure how long to have the phone's volume turn off. 
+* User needs to click enable `LocationFence`
+ * User must click to track her location along with address
+ * User must set a perimeter
+* User can enable headphones to be excluded while device is muted
+* User cannot click to enable fence if there is anything missing such as perimeter or an interval etc
